@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoNotes | A2 Unit 3 Diagrams — Business Behaviour</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0e0c;--bg2:#181714;--surface:#1e1c18;--accent:#c9a84c;--red:#e05555;--green:#5eb87a;--blue:#6da0e0;--purple:#b87ce0;--text:#f0ede5;--text2:#c4bfb2;--muted:#7a7568;--border:#2e2c26;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6;}
+header{background:var(--surface);border-bottom:2px solid var(--border);padding:1rem 2rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:50;}
+.hlogo{font-family:'DM Mono',monospace;font-size:.68rem;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;}
+.htag{background:var(--accent);color:#0f0e0c;font-family:'DM Mono',monospace;font-size:.62rem;padding:.2rem .65rem;border-radius:2px;}
+.htitle{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;}
+main{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 6rem;}
+.page-title{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;margin-bottom:.4rem;}
+.page-title em{color:var(--accent);font-style:italic;}
+.page-sub{color:var(--muted);font-size:.9rem;margin-bottom:2.5rem;}
+.diagram-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.diagram-card{background:var(--surface);border:1.5px solid var(--border);border-radius:5px;overflow:hidden;}
+.diagram-card.wide{grid-column:1/-1;}
+.d-header{background:var(--bg2);padding:.8rem 1.2rem;border-bottom:1.5px solid var(--border);display:flex;align-items:center;gap:.75rem;}
+.d-num{font-family:'DM Mono',monospace;font-size:.62rem;color:var(--accent);background:rgba(201,168,76,.12);padding:.18rem .5rem;border-radius:3px;}
+.d-title{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:700;}
+.d-body{padding:1.2rem;}
+.d-body svg{width:100%;height:auto;display:block;margin-bottom:1rem;}
+.d-explain{font-size:.83rem;color:var(--text2);line-height:1.7;}
+.d-explain strong{color:var(--accent);}
+.d-explain ul{padding-left:1.2rem;margin:.4rem 0;}
+.d-explain li{margin-bottom:.22rem;}
+.exam-tip{background:rgba(224,85,85,.06);border-left:3px solid var(--red);padding:.6rem .9rem;margin-top:.8rem;font-size:.8rem;color:var(--text2);border-radius:0 3px 3px 0;}
+.exam-tip::before{content:'★ EXAM TIP: ';font-weight:700;color:var(--red);font-family:'DM Mono',monospace;font-size:.68rem;}
+.section-label{font-family:'DM Mono',monospace;font-size:.65rem;color:#0f0e0c;background:var(--accent);padding:.4rem .9rem;margin:2rem 0 1rem;border-radius:2px;display:inline-block;letter-spacing:.1em;text-transform:uppercase;}
+@media(max-width:760px){.diagram-grid{grid-template-columns:1fr;}.diagram-card.wide{grid-column:1;}}
+</style>
+</head>
+<body>
+<header>
+  <span class="hlogo">EcoNotes</span>
+  <span class="htag">A2 · Unit 3</span>
+  <span class="htitle">Business Behaviour & Market Structures — Diagram Reference</span>
+</header>
+<main>
+<div class="page-title">A2 Unit 3 <em>Diagrams</em></div>
+<p class="page-sub">All essential diagrams for Pearson Edexcel IAL A2 Economics Unit 3 (WEC13/01) — profit maximisation, cost curves, market structures and labour markets.</p>
+
+<div class="section-label">3.1 — Revenue, Costs & Profit Maximisation</div>
+<div class="diagram-grid">
+
+<!-- PROFIT MAXIMISATION MC=MR -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.1</span><span class="d-title">Profit Maximisation — MC = MR Rule</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u1)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u1)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Q</text>
+      <text x="20" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">£</text>
+      <!-- MC curve (U-shaped but upward sloping shown) -->
+      <path d="M 80 270 Q 160 100 180 95 Q 220 90 380 55" stroke="#e05555" stroke-width="2.5" fill="none"/>
+      <text x="383" y="53" font-family="DM Sans" font-size="12" fill="#e05555" font-weight="600">MC</text>
+      <!-- AC curve (higher U-shape) -->
+      <path d="M 80 290 Q 175 130 210 120 Q 270 115 380 130" stroke="#c9a84c" stroke-width="2" fill="none"/>
+      <text x="383" y="128" font-family="DM Sans" font-size="12" fill="#c9a84c" font-weight="600">AC</text>
+      <!-- AR/Demand (downward sloping for imperfect) -->
+      <line x1="80" y1="58" x2="420" y2="268" stroke="#6da0e0" stroke-width="2.5"/>
+      <text x="424" y="266" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">AR (D)</text>
+      <!-- MR (below AR, twice slope) -->
+      <line x1="80" y1="58" x2="250" y2="268" stroke="#6da0e0" stroke-width="2" stroke-dasharray="6,4"/>
+      <text x="254" y="270" font-family="DM Sans" font-size="12" fill="#6da0e0">MR</text>
+      <!-- MC=MR at Q=185 -->
+      <!-- MC at Q=185: approximately y=100 -->
+      <!-- MR: from (80,58) to (250,268), at x=185: y=58+(268-58)/(250-80)*(185-80) = 58+1.235*105 = 187.7 ≈ 188 -->
+      <!-- MC at x=185 from path: approximately 100 -->
+      <!-- Let's say MC=MR at x=200, y=105 -->
+      <circle cx="200" cy="105" r="7" fill="#5eb87a"/>
+      <text x="210" y="103" font-family="DM Mono" font-size="11" fill="#5eb87a" font-weight="700">MC = MR (Q*)</text>
+      <!-- Vertical from Q* up to AR -->
+      <line x1="200" y1="105" x2="200" y2="330" stroke="#5eb87a" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="194" y="344" font-family="DM Sans" font-size="12" fill="#5eb87a" font-weight="600">Q*</text>
+      <!-- Price at Q* on AR: AR goes from (80,58) to (420,268) -->
+      <!-- At x=200: y = 58 + (268-58)/(420-80) * (200-80) = 58 + 0.618*120 = 58+74.1 = 132 -->
+      <circle cx="200" cy="132" r="5" fill="#6da0e0"/>
+      <line x1="55" y1="132" x2="200" y2="132" stroke="#6da0e0" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="38" y="136" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">P*</text>
+      <!-- AC at Q*: approximately 125 -->
+      <line x1="55" y1="122" x2="200" y2="122" stroke="#c9a84c" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="38" y="126" font-family="DM Sans" font-size="11" fill="#c9a84c">AC*</text>
+      <!-- Supernormal profit rectangle -->
+      <rect x="55" y="122" width="145" height="10" fill="rgba(94,184,122,0.25)" stroke="#5eb87a" stroke-width="1"/>
+      <text x="80" y="120" font-family="DM Mono" font-size="10" fill="#5eb87a">Supernormal profit per unit</text>
+      <!-- Full profit box -->
+      <rect x="55" y="122" width="145" height="208" fill="rgba(94,184,122,0.08)" stroke="#5eb87a" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="90" y="240" font-family="DM Sans" font-size="11" fill="#5eb87a">Profit</text>
+      <text x="90" y="254" font-family="DM Sans" font-size="11" fill="#5eb87a">= (P*−AC*)×Q*</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Profit maximisation rule: MC = MR</strong>
+      <ul>
+        <li>If MR &gt; MC: firm gains more from next unit → increase output</li>
+        <li>If MR &lt; MC: next unit costs more than it earns → reduce output</li>
+        <li>At MC = MR (Q*): profit is maximised</li>
+        <li><strong>Price P*:</strong> read off the demand (AR) curve at Q*</li>
+        <li><strong>Supernormal profit</strong> = (P* − AC*) × Q* — shaded rectangle above AC</li>
+        <li>If AC &gt; AR at Q*: firm makes a <em>loss</em> (rectangle below AC)</li>
+      </ul>
+      <div class="exam-tip">Always find Q* first (where MC=MR), then go up to AR to find P*. Never read price off the MR curve. The profit/loss rectangle goes from AC to AR at Q* — shade it and clearly label it.</div>
+    </div>
+  </div>
+</div>
+
+<!-- COST CURVES -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.2</span><span class="d-title">Short-Run Cost Curves (MC, AVC, AFC, ATC)</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u2)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u2)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Q</text>
+      <text x="20" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">£</text>
+      <!-- AFC - continuously falling -->
+      <path d="M 75 50 Q 150 180 250 240 Q 350 280 430 300" stroke="#b87ce0" stroke-width="2" fill="none"/>
+      <text x="432" y="298" font-family="DM Sans" font-size="11" fill="#b87ce0" font-weight="600">AFC</text>
+      <!-- AVC - U-shaped -->
+      <path d="M 90 250 Q 190 140 240 135 Q 300 130 380 165 Q 410 180 430 200" stroke="#6da0e0" stroke-width="2" fill="none"/>
+      <text x="432" y="198" font-family="DM Sans" font-size="11" fill="#6da0e0" font-weight="600">AVC</text>
+      <!-- ATC = AVC + AFC (U-shaped, higher) -->
+      <path d="M 90 270 Q 200 150 255 140 Q 310 136 380 165 Q 415 185 430 215" stroke="#c9a84c" stroke-width="2.5" fill="none"/>
+      <text x="432" y="213" font-family="DM Sans" font-size="12" fill="#c9a84c" font-weight="600">ATC</text>
+      <!-- MC - U-shaped, crosses AVC and ATC at their minima -->
+      <path d="M 90 280 Q 170 100 200 90 Q 230 82 260 80 Q 310 82 380 120 Q 410 145 430 175" stroke="#e05555" stroke-width="2.5" fill="none"/>
+      <text x="432" y="173" font-family="DM Sans" font-size="12" fill="#e05555" font-weight="600">MC</text>
+      <!-- MC crosses AVC at AVC min (~Q=240, y≈135) -->
+      <circle cx="242" cy="135" r="5" fill="#6da0e0"/>
+      <line x1="242" y1="135" x2="242" y2="330" stroke="#6da0e0" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="236" y="344" font-family="DM Sans" font-size="10" fill="#6da0e0">Q_AVC</text>
+      <!-- MC crosses ATC at ATC min (~Q=255, y≈140) -->
+      <circle cx="260" cy="140" r="5" fill="#c9a84c"/>
+      <line x1="260" y1="140" x2="260" y2="330" stroke="#c9a84c" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="254" y="344" font-family="DM Sans" font-size="10" fill="#c9a84c">Q_ATC</text>
+      <!-- Vertical gap = AFC annotation -->
+      <line x1="380" y1="165" x2="380" y2="200" stroke="#b87ce0" stroke-width="1.5" stroke-dasharray="3,3"/>
+      <text x="385" y="187" font-family="DM Mono" font-size="9" fill="#b87ce0">AFC</text>
+      <!-- ATC = AVC + AFC label -->
+      <text x="60" y="45" font-family="DM Mono" font-size="10" fill="#c4bfb2">ATC = AVC + AFC</text>
+      <text x="60" y="58" font-family="DM Mono" font-size="10" fill="#c4bfb2">MC cuts AVC &amp; ATC at their minima</text>
+    </svg>
+    <div class="d-explain">
+      <strong>MC cuts both AVC and ATC at their minimum points</strong> — this is a mathematical rule, not a coincidence.
+      <ul>
+        <li><strong>AFC:</strong> Fixed costs spread over more units → always falling</li>
+        <li><strong>AVC:</strong> Variable cost per unit — U-shaped due to law of diminishing returns</li>
+        <li><strong>ATC = AVC + AFC:</strong> U-shaped, minimum at higher Q than AVC min (AFC still falling)</li>
+        <li>When MC &lt; AVC → AVC falling. When MC &gt; AVC → AVC rising</li>
+        <li>Vertical gap between ATC and AVC = AFC at any Q</li>
+      </ul>
+      <div class="exam-tip">The most tested rule: MC always passes through the minimum of AVC and ATC. If MC is below AC, AC is still falling. If MC is above AC, AC is rising. This is the same logic as a batting average.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end section -->
+
+<div class="section-label">3.2 — Perfect Competition</div>
+<div class="diagram-grid">
+
+<!-- PERFECT COMPETITION SR AND LR -->
+<div class="diagram-card wide">
+  <div class="d-header"><span class="d-num">3.3</span><span class="d-title">Perfect Competition — Short Run, Long Run & Industry</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 980 360" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <!-- Industry Panel -->
+      <text x="150" y="16" font-family="Cormorant Garamond" font-size="14" fill="#c9a84c" font-weight="700" text-anchor="middle">Industry (Price Determination)</text>
+      <line x1="30" y1="310" x2="280" y2="310" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <line x1="30" y1="310" x2="30" y2="25" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <text x="285" y="314" font-family="DM Sans" font-size="11" fill="#c4bfb2">Q (industry)</text>
+      <text x="18" y="22" font-family="DM Sans" font-size="11" fill="#c4bfb2">P</text>
+      <line x1="50" y1="55" x2="260" y2="280" stroke="#6da0e0" stroke-width="2.5"/>
+      <text x="263" y="278" font-family="DM Sans" font-size="11" fill="#6da0e0" font-weight="600">D</text>
+      <line x1="50" y1="280" x2="260" y2="55" stroke="#e05555" stroke-width="2.5"/>
+      <text x="263" y="53" font-family="DM Sans" font-size="11" fill="#e05555" font-weight="600">S</text>
+      <circle cx="155" cy="167" r="6" fill="#5eb87a"/>
+      <line x1="30" y1="167" x2="155" y2="167" stroke="#5eb87a" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="15" y="171" font-family="DM Sans" font-size="11" fill="#5eb87a" font-weight="600">P*</text>
+
+      <!-- SR Firm panel (supernormal profit) -->
+      <text x="500" y="16" font-family="Cormorant Garamond" font-size="14" fill="#5eb87a" font-weight="700" text-anchor="middle">SR Firm (Supernormal Profit)</text>
+      <line x1="320" y1="310" x2="680" y2="310" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <line x1="320" y1="310" x2="320" y2="25" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <text x="685" y="314" font-family="DM Sans" font-size="11" fill="#c4bfb2">q (firm)</text>
+      <text x="308" y="22" font-family="DM Sans" font-size="11" fill="#c4bfb2">£</text>
+      <!-- MC -->
+      <path d="M 340 275 Q 430 100 460 93 Q 510 88 620 75" stroke="#e05555" stroke-width="2"/>
+      <text x="623" y="73" font-family="DM Sans" font-size="11" fill="#e05555" font-weight="600">MC</text>
+      <!-- AC -->
+      <path d="M 340 285 Q 440 130 475 122 Q 530 118 620 140" stroke="#c9a84c" stroke-width="2"/>
+      <text x="623" y="138" font-family="DM Sans" font-size="11" fill="#c9a84c" font-weight="600">AC</text>
+      <!-- AR=MR=P* (horizontal line) -->
+      <line x1="330" y1="167" x2="665" y2="167" stroke="#5eb87a" stroke-width="2.5"/>
+      <text x="655" y="162" font-family="DM Sans" font-size="11" fill="#5eb87a" font-weight="600">AR=MR=P*</text>
+      <!-- MC=MR at q_sr -->
+      <!-- MC at y=167: approx x=475 -->
+      <circle cx="475" cy="167" r="6" fill="#5eb87a"/>
+      <line x1="475" y1="167" x2="475" y2="310" stroke="#5eb87a" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="469" y="324" font-family="DM Sans" font-size="11" fill="#5eb87a">q*</text>
+      <!-- AC at q=475: approximately 125 -->
+      <line x1="320" y1="125" x2="475" y2="125" stroke="#c9a84c" stroke-width="1.2" stroke-dasharray="3,3"/>
+      <text x="306" y="129" font-family="DM Sans" font-size="10" fill="#c9a84c">AC</text>
+      <!-- Supernormal profit rectangle -->
+      <rect x="320" y="125" width="155" height="42" fill="rgba(94,184,122,0.2)" stroke="#5eb87a" stroke-width="1.2"/>
+      <text x="365" y="150" font-family="DM Mono" font-size="10" fill="#5eb87a">Supernormal profit</text>
+      <text x="308" y="171" font-family="DM Sans" font-size="10" fill="#5eb87a">P*</text>
+
+      <!-- LR Firm panel (normal profit) -->
+      <text x="830" y="16" font-family="Cormorant Garamond" font-size="14" fill="#c9a84c" font-weight="700" text-anchor="middle">LR Firm (Normal Profit only)</text>
+      <line x1="710" y1="310" x2="965" y2="310" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <line x1="710" y1="310" x2="710" y2="25" stroke="#c4bfb2" stroke-width="1.5" marker-end="url(#u3)"/>
+      <text x="968" y="314" font-family="DM Sans" font-size="11" fill="#c4bfb2">q</text>
+      <text x="698" y="22" font-family="DM Sans" font-size="11" fill="#c4bfb2">£</text>
+      <!-- MC -->
+      <path d="M 730 275 Q 820 100 850 93 Q 900 88 960 78" stroke="#e05555" stroke-width="2"/>
+      <text x="962" y="76" font-family="DM Sans" font-size="11" fill="#e05555" font-weight="600">MC</text>
+      <!-- AC -->
+      <path d="M 730 285 Q 830 130 865 122 Q 920 118 960 140" stroke="#c9a84c" stroke-width="2"/>
+      <text x="962" y="138" font-family="DM Sans" font-size="11" fill="#c9a84c" font-weight="600">AC</text>
+      <!-- AR=MR tangent to AC at minimum -->
+      <!-- AC minimum at approx q=865, y=122 -->
+      <line x1="720" y1="122" x2="958" y2="122" stroke="#5eb87a" stroke-width="2.5"/>
+      <text x="950" y="117" font-family="DM Sans" font-size="11" fill="#5eb87a" font-weight="600">AR=MR=P*</text>
+      <circle cx="865" cy="122" r="7" fill="#c9a84c"/>
+      <text x="873" y="119" font-family="DM Mono" font-size="10" fill="#c9a84c">min AC</text>
+      <line x1="865" y1="122" x2="865" y2="310" stroke="#5eb87a" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="859" y="324" font-family="DM Sans" font-size="11" fill="#5eb87a">q*</text>
+      <text x="706" y="126" font-family="DM Sans" font-size="10" fill="#5eb87a">P*</text>
+      <text x="730" y="290" font-family="DM Mono" font-size="9" fill="#c9a84c">AR = AC → Normal profit only</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Short run (middle panel):</strong> SR supernormal profits attract new firms (free entry). <strong>Long run (right panel):</strong> New firms enter → supply increases → price falls back to minimum AC → only normal profit remains. AR=MR is tangent to AC at its minimum.<br>
+      <strong>Key features of perfect competition:</strong> many buyers/sellers, homogeneous product, perfect information, free entry/exit, price takers (AR=MR=P).
+      <ul>
+        <li>LR equilibrium: P = min AC → productively efficient</li>
+        <li>LR equilibrium: P = MC → allocatively efficient</li>
+      </ul>
+      <div class="exam-tip">In perfect competition the LR outcome is both allocatively efficient (P=MC) and productively efficient (P=min AC). This is the benchmark for evaluating other market structures. Contrast with monopoly where P&gt;MC and P&gt;min AC.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MONOPOLY -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.4</span><span class="d-title">Monopoly — Profit Max & Welfare Loss</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u4)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u4)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Q</text>
+      <text x="20" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">£</text>
+      <!-- MC (rising) -->
+      <path d="M 80 280 Q 200 130 300 100 Q 360 90 420 75" stroke="#e05555" stroke-width="2.5" fill="none"/>
+      <text x="423" y="73" font-family="DM Sans" font-size="12" fill="#e05555" font-weight="600">MC</text>
+      <!-- AC -->
+      <path d="M 80 295 Q 200 145 250 133 Q 310 128 380 148 Q 400 158 420 175" stroke="#c9a84c" stroke-width="2" fill="none"/>
+      <text x="423" y="173" font-family="DM Sans" font-size="12" fill="#c9a84c" font-weight="600">AC</text>
+      <!-- Demand (AR) - downward sloping -->
+      <line x1="80" y1="55" x2="420" y2="275" stroke="#6da0e0" stroke-width="2.5"/>
+      <text x="423" y="273" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">AR (D)</text>
+      <!-- MR (steeper downward, same intercept) -->
+      <line x1="80" y1="55" x2="250" y2="275" stroke="#6da0e0" stroke-width="2" stroke-dasharray="7,4"/>
+      <text x="253" y="278" font-family="DM Sans" font-size="12" fill="#6da0e0">MR</text>
+      <!-- MC=MR at Q_m: MR line at x=195 → y = 55+(275-55)/(250-80)*(195-80) = 55+1.294*115 = 55+148.8 = 203.8; but MC curve at x=195 ≈ 142 -->
+      <!-- Let me find where MC=MR properly. MC goes through (80,280),(200,130),(300,100); MR goes through (80,55),(250,275) -->
+      <!-- Let's say MC=MR at Q=180, y=155 (approximate) -->
+      <circle cx="180" cy="155" r="7" fill="#5eb87a"/>
+      <line x1="180" y1="155" x2="180" y2="330" stroke="#5eb87a" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="170" y="344" font-family="DM Sans" font-size="12" fill="#5eb87a" font-weight="600">Qm</text>
+      <!-- AR at Qm: y = 55+(275-55)/(420-80)*(180-80) = 55 + 0.647*100 = 55+64.7 = 119.7 ≈ 120 -->
+      <line x1="55" y1="120" x2="180" y2="120" stroke="#6da0e0" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="37" y="124" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">Pm</text>
+      <circle cx="180" cy="120" r="5" fill="#6da0e0"/>
+      <!-- AC at Qm: approximately 140 -->
+      <line x1="55" y1="140" x2="180" y2="140" stroke="#c9a84c" stroke-width="1.2" stroke-dasharray="3,3"/>
+      <text x="37" y="144" font-family="DM Sans" font-size="10" fill="#c9a84c">ACm</text>
+      <!-- Profit rectangle: from ACm=140 to Pm=120, width=Qm=180-55=125 -->
+      <rect x="55" y="120" width="125" height="20" fill="rgba(94,184,122,0.25)" stroke="#5eb87a" stroke-width="1.2"/>
+      <text x="85" y="133" font-family="DM Mono" font-size="9" fill="#5eb87a">Supernormal profit</text>
+      <!-- Competitive output (P=MC): where MC=AR -->
+      <!-- AR: y = 55+0.647*(x-80); MC approx 280-1.5*(x-80) for lower range -->
+      <!-- At y=190 on AR: x = 80+(190-55)/0.647 = 80+208.7 = 288.7 ≈ 290 -->
+      <line x1="290" y1="330" x2="290" y2="185" stroke="#b87ce0" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="285" y="344" font-family="DM Mono" font-size="9" fill="#b87ce0">Qc</text>
+      <!-- AR at Qc: y=55+0.647*210=55+136=191 -->
+      <line x1="55" y1="191" x2="290" y2="191" stroke="#b87ce0" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="37" y="195" font-family="DM Mono" font-size="9" fill="#b87ce0">Pc</text>
+      <!-- Deadweight welfare loss triangle -->
+      <polygon points="180,120 290,191 180,191" fill="rgba(224,85,85,0.25)" stroke="#e05555" stroke-width="1.2"/>
+      <text x="190" y="168" font-family="DM Mono" font-size="9" fill="#e05555">DWL</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Monopoly profit maximisation:</strong> Sets MC = MR → output Qm (less than competitive output Qc). Reads price Pm off AR curve (Pm &gt; Pc = competitive price).
+      <ul>
+        <li><strong>Supernormal profit:</strong> (Pm − ACm) × Qm — can persist in long run due to barriers to entry</li>
+        <li><strong>Deadweight welfare loss (DWL):</strong> Triangle between Qm and Qc — consumers willing to pay more than MC but not served</li>
+        <li><strong>Allocatively inefficient:</strong> P &gt; MC</li>
+        <li><strong>Productively inefficient:</strong> usually P &gt; min AC (not at min AC)</li>
+        <li><strong>X-inefficiency:</strong> no competitive pressure → costs drift upward</li>
+      </ul>
+      <div class="exam-tip">The DWL triangle is the key welfare argument against monopoly. However, dynamic efficiency arguments go the other way — monopoly profits fund R&D that benefits consumers in the long run (Schumpeterian argument). Include both sides in an essay.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MONOPOLISTIC COMPETITION -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.5</span><span class="d-title">Monopolistic Competition — SR & LR</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u5)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u5)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Q</text>
+      <text x="20" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">£</text>
+      <!-- MC -->
+      <path d="M 80 285 Q 200 120 240 108 Q 310 95 380 78" stroke="#e05555" stroke-width="2" fill="none"/>
+      <text x="383" y="76" font-family="DM Sans" font-size="11" fill="#e05555" font-weight="600">MC</text>
+      <!-- AC -->
+      <path d="M 80 300 Q 210 140 255 130 Q 310 126 380 148" stroke="#c9a84c" stroke-width="2" fill="none"/>
+      <text x="383" y="146" font-family="DM Sans" font-size="11" fill="#c9a84c" font-weight="600">AC</text>
+      <!-- LR AR (tangent to AC - lower demand due to entry) -->
+      <line x1="80" y1="65" x2="400" y2="260" stroke="#5eb87a" stroke-width="2" stroke-dasharray="6,4"/>
+      <text x="403" y="258" font-family="DM Sans" font-size="11" fill="#5eb87a">AR_LR</text>
+      <!-- LR MR -->
+      <line x1="80" y1="65" x2="240" y2="260" stroke="#5eb87a" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="243" y="263" font-family="DM Sans" font-size="11" fill="#5eb87a">MR_LR</text>
+      <!-- SR AR (higher, before new entry) -->
+      <line x1="80" y1="45" x2="400" y2="240" stroke="#6da0e0" stroke-width="2"/>
+      <text x="403" y="238" font-family="DM Sans" font-size="11" fill="#6da0e0" font-weight="600">AR_SR</text>
+      <!-- SR MR -->
+      <line x1="80" y1="45" x2="240" y2="240" stroke="#6da0e0" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="243" y="243" font-family="DM Sans" font-size="11" fill="#6da0e0">MR_SR</text>
+      <!-- SR profit max: MC=MR_SR -->
+      <!-- MR_SR: at x=190, y=45+(240-45)/(240-80)*(190-80) = 45+1.219*110 = 45+134 = 179 -->
+      <!-- MC at x=190: approx y=135 -->
+      <!-- They cross approx at x=175, y=155 -->
+      <circle cx="175" cy="158" r="5" fill="#6da0e0"/>
+      <!-- LR profit max: MC=MR_LR, AC=AR_LR (tangency) -->
+      <!-- LR AR tangent to AC: at the tangency point, approx x=225, y=145 -->
+      <circle cx="225" cy="145" r="7" fill="#5eb87a"/>
+      <text x="233" y="142" font-family="DM Mono" font-size="9" fill="#5eb87a">LR: AR tangent to AC</text>
+      <line x1="225" y1="145" x2="225" y2="330" stroke="#5eb87a" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="219" y="344" font-family="DM Sans" font-size="11" fill="#5eb87a">Q_LR</text>
+      <line x1="55" y1="145" x2="225" y2="145" stroke="#5eb87a" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="37" y="149" font-family="DM Sans" font-size="11" fill="#5eb87a">P_LR</text>
+      <!-- Excess capacity annotation -->
+      <!-- Min AC at x=255, LR output at x=225 -->
+      <line x1="225" y1="290" x2="255" y2="290" stroke="#b87ce0" stroke-width="1.5" marker-end="url(#u5)"/>
+      <text x="225" y="310" font-family="DM Mono" font-size="9" fill="#b87ce0">Excess capacity</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Monopolistic competition:</strong> Many firms, differentiated products, free entry/exit. Examples: restaurants, hairdressers.
+      <ul>
+        <li><strong>Short run (AR_SR):</strong> Firms can earn supernormal profit</li>
+        <li><strong>Long run (AR_LR):</strong> New firms enter → each firm's demand falls → AR_LR is tangent to AC → only normal profit</li>
+        <li><strong>Excess capacity:</strong> Firms produce at Q_LR which is below min AC — productively inefficient</li>
+        <li>P &gt; MC → allocatively inefficient</li>
+        <li><strong>Benefit:</strong> Product variety and choice for consumers</li>
+      </ul>
+      <div class="exam-tip">The key diagram here is the tangency condition in LR: AR just touches AC at the profit-maximising output. This shows normal profit is being made and there is no incentive for further entry or exit.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end section -->
+
+<div class="section-label">3.3 — Labour Markets</div>
+<div class="diagram-grid">
+
+<!-- LABOUR MARKET EQUILIBRIUM -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.6</span><span class="d-title">Labour Market — MRP & Wage Determination</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u6" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u6)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u6)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Labour (N)</text>
+      <text x="10" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">Wage (W)</text>
+      <!-- Labour Supply (upward sloping) -->
+      <line x1="80" y1="280" x2="380" y2="65" stroke="#6da0e0" stroke-width="2.5"/>
+      <text x="383" y="63" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">S_L</text>
+      <!-- MRP = Labour Demand (downward sloping) -->
+      <line x1="80" y1="65" x2="400" y2="280" stroke="#e05555" stroke-width="2.5"/>
+      <text x="403" y="278" font-family="DM Sans" font-size="12" fill="#e05555" font-weight="600">D_L = MRP</text>
+      <!-- Equilibrium -->
+      <circle cx="240" cy="172" r="7" fill="#c9a84c"/>
+      <line x1="55" y1="172" x2="240" y2="172" stroke="#c9a84c" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <line x1="240" y1="172" x2="240" y2="330" stroke="#c9a84c" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="37" y="176" font-family="DM Sans" font-size="12" fill="#c9a84c" font-weight="600">W*</text>
+      <text x="232" y="344" font-family="DM Sans" font-size="12" fill="#c9a84c" font-weight="600">N*</text>
+      <!-- MRP formula -->
+      <rect x="60" y="38" width="200" height="34" rx="3" fill="#1e1c18" stroke="#2e2c26" stroke-width="1.2"/>
+      <text x="162" y="52" font-family="DM Mono" font-size="10" fill="#c9a84c" text-anchor="middle">MRP = MPP × MR</text>
+      <text x="162" y="65" font-family="DM Mono" font-size="10" fill="#c4bfb2" text-anchor="middle">(firm demand for labour)</text>
+      <!-- Minimum wage above W* -->
+      <line x1="55" y1="120" x2="440" y2="120" stroke="#5eb87a" stroke-width="2" stroke-dasharray="8,5"/>
+      <text x="415" y="115" font-family="DM Mono" font-size="10" fill="#5eb87a">W_min</text>
+      <!-- Unemployment gap at W_min -->
+      <!-- S_L at y=120: x = 80+(280-120)/(280-65)*(380-80) = 80+160/215*300 = 80+223.3 = 303.3 -->
+      <!-- D_L at y=120: x = 80+(280-120)/(280-65)*(400-80) = 80+160/215*320 = 80+238 = 318 -->
+      <!-- Actually S_L: from (80,280) to (380,65): at y=120, x = 80+(280-120)/(280-65)*(380-80) = 80+0.744*300 = 80+223 = 303 -->
+      <!-- D_L: from (80,65) to (400,280): at y=120: x = 80+(120-65)/(280-65)*(400-80) = 80+55/215*320 = 80+81.9 = 162 -->
+      <circle cx="162" cy="120" r="4" fill="#e05555"/>
+      <circle cx="303" cy="120" r="4" fill="#6da0e0"/>
+      <line x1="162" y1="148" x2="303" y2="148" stroke="#b87ce0" stroke-width="1.5"/>
+      <text x="185" y="163" font-family="DM Mono" font-size="9" fill="#b87ce0">Unemployment surplus</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Marginal Revenue Product (MRP):</strong> The additional revenue a firm gets from employing one more worker. MRP = MPP × MR. This is the firm's labour demand curve.
+      <ul>
+        <li>Firm hires where <strong>W = MRP</strong> (wage = marginal revenue product)</li>
+        <li>Equilibrium wage W* and employment N* determined at intersection</li>
+        <li><strong>Minimum wage above W*:</strong> Employers demand fewer workers (Nd falls), more workers supply labour (Ns rises) → unemployment = Ns − Nd</li>
+        <li>MRP shifts right if MPP rises (productivity increase) or MR rises (product price increase)</li>
+      </ul>
+      <div class="exam-tip">The labour demand curve IS the MRP curve. The MRP theory is the key theoretical justification for wages — workers are paid their marginal contribution to revenue. Higher-skilled workers have higher MRP → higher wages.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MONOPSONY -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">3.7</span><span class="d-title">Monopsony in the Labour Market</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="u7" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#c4bfb2"/></marker></defs>
+      <line x1="55" y1="330" x2="455" y2="330" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u7)"/>
+      <line x1="55" y1="330" x2="55" y2="25" stroke="#c4bfb2" stroke-width="1.8" marker-end="url(#u7)"/>
+      <text x="460" y="334" font-family="DM Sans" font-size="13" fill="#c4bfb2">Labour (N)</text>
+      <text x="10" y="20" font-family="DM Sans" font-size="13" fill="#c4bfb2">Wage (W)</text>
+      <!-- S_L = ACL (upward sloping) -->
+      <line x1="80" y1="285" x2="380" y2="65" stroke="#6da0e0" stroke-width="2.5"/>
+      <text x="383" y="63" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">S_L = ACL</text>
+      <!-- MCL (above S_L, steeper) -->
+      <line x1="80" y1="285" x2="240" y2="65" stroke="#b87ce0" stroke-width="2.5"/>
+      <text x="243" y="63" font-family="DM Sans" font-size="12" fill="#b87ce0" font-weight="600">MCL</text>
+      <!-- MRP = D_L (downward sloping) -->
+      <line x1="80" y1="65" x2="400" y2="285" stroke="#e05555" stroke-width="2.5"/>
+      <text x="403" y="283" font-family="DM Sans" font-size="12" fill="#e05555" font-weight="600">MRP (D_L)</text>
+      <!-- Monopsonist: MCL = MRP → N_m -->
+      <!-- MCL: from (80,285) to (240,65): y = 285 + (65-285)/(240-80)*(x-80) = 285 - 1.375*(x-80) -->
+      <!-- MRP: from (80,65) to (400,285): y = 65 + (285-65)/(400-80)*(x-80) = 65 + 0.6875*(x-80) -->
+      <!-- MCL = MRP: 285-1.375(x-80) = 65+0.6875(x-80) → 220 = 2.0625(x-80) → x-80 = 106.7 → x=186.7≈187 -->
+      <!-- y at x=187: MRP = 65+0.6875*107 = 65+73.6 = 138.6 ≈ 139 -->
+      <circle cx="187" cy="139" r="7" fill="#b87ce0"/>
+      <text x="195" y="136" font-family="DM Mono" font-size="10" fill="#b87ce0">MCL = MRP</text>
+      <line x1="187" y1="139" x2="187" y2="330" stroke="#b87ce0" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="179" y="344" font-family="DM Sans" font-size="12" fill="#b87ce0" font-weight="600">N_m</text>
+      <!-- Wage: read from S_L at N_m: S_L at x=187: y = 285-1.375*(187-80) = 285-147.1=137.9 -->
+      <!-- Actually let me recalc: S_L from (80,285) to (380,65): y = 285+(65-285)/(380-80)*(x-80) = 285-0.733*(x-80) -->
+      <!-- At x=187: y = 285-0.733*107 = 285-78.4 = 206.6 ≈ 207 -->
+      <circle cx="187" cy="207" r="5" fill="#6da0e0"/>
+      <line x1="55" y1="207" x2="187" y2="207" stroke="#6da0e0" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="37" y="211" font-family="DM Sans" font-size="12" fill="#6da0e0" font-weight="600">W_m</text>
+      <!-- Competitive equilibrium (S_L = MRP) -->
+      <!-- S_L = MRP: 285-0.733(x-80) = 65+0.6875(x-80) → 220 = 1.4205(x-80) → x-80=154.9 → x=234.9≈235 -->
+      <!-- y = 65+0.6875*155 = 65+106.6 = 171.6 ≈ 172 -->
+      <circle cx="235" cy="172" r="5" fill="#c9a84c"/>
+      <line x1="55" y1="172" x2="235" y2="172" stroke="#c9a84c" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <line x1="235" y1="172" x2="235" y2="330" stroke="#c9a84c" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="37" y="176" font-family="DM Sans" font-size="10" fill="#c9a84c">W_c</text>
+      <text x="229" y="344" font-family="DM Mono" font-size="9" fill="#c9a84c">N_c</text>
+      <!-- Exploitation gap arrow -->
+      <line x1="187" y1="172" x2="187" y2="213" stroke="#e05555" stroke-width="1.5" stroke-dasharray="3,3"/>
+      <text x="192" y="195" font-family="DM Mono" font-size="9" fill="#e05555">Exploitation</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Monopsony:</strong> Single buyer of labour (e.g. NHS as main employer of nurses, Amazon in a one-factory town).
+      <ul>
+        <li>To hire more workers, must raise wage for ALL workers → <strong>MCL &gt; ACL</strong></li>
+        <li>Profit maximise where <strong>MCL = MRP</strong> → hires N_m (less than competitive N_c)</li>
+        <li>Pays wage W_m (less than competitive W_c = MRP) → <strong>monopsonistic exploitation</strong></li>
+        <li>Gap between MRP and W_m = exploitation per worker</li>
+        <li><strong>Minimum wage can actually increase employment</strong> in a monopsony — it removes the upward-sloping MCL up to the minimum wage level</li>
+      </ul>
+      <div class="exam-tip">The minimum wage counterargument is critical here. In a competitive market, minimum wage above W* causes unemployment. But in a monopsony, minimum wage set between W_m and W_c can raise both wages AND employment simultaneously. This is examiners' favourite evaluation point.</div>
+    </div>
+  </div>
+</div>
+
+</div>
+</main>
+</body>
+</html>
